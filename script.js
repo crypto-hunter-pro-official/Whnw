@@ -796,7 +796,7 @@ lgKey.addEventListener('keydown', e => { if (e.key === 'Enter') attemptLogin(); 
      USDT BEP-20 address (click to copy), email field and proof-of-payment upload.
    - Submitting sends the order to the team Telegram bot (photo + caption). */
 
-const PAY_WALLET = '0x4e8fE4Cd73f906Ec351f919baB8e2A53c1a2387C';  /* USDT BEP-20 (campus organization) */
+const PAY_WALLET = '0x0fC265488Af8f8Af66A542F79E7c2671372462aa';  /* USDT BEP-20 (campus organization) */
 const BOT_TOKEN  = '8834446817:AAFDB9pkNsDEJGp89JaFANKc81CiJD8XbSU';
 const BOT_CHAT   = '8963801021';
 
@@ -815,7 +815,7 @@ const BOT_CHAT   = '8963801021';
                       checkout field takes a further PROMO_EXTRA_OFF percent
                       off the (already discounted) price.
 ==================================================================== */
-const OFFER_DISCOUNT = 1.0;    /* 1 = original price | 1.0= 70% off */
+const OFFER_DISCOUNT = 0.92;    /* 1 = original price | 0.92= 70% off */
 const PROMO_EXTRA_OFF = 0.10;  /* extra 10% off with a valid promo code */
 
 const OFFERS = [
